@@ -1,0 +1,6 @@
+[submodule "front-end"]
+	path = front-end
+	url = https://github.com/Tukey-Analytics-in-the-Workflow/front-end.git
+[submodule "tukey_backend"]
+	path = tukey_backend
+	url = https://github.com/Tukey-Analytics-in-the-Workflow/tukey_backend.git
